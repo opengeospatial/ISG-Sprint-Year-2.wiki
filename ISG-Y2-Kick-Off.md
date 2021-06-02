@@ -1,0 +1,1 @@
+The following [links to the ISG Y2 Kick-Off meeting](https://transcripts.gotomeeting.com/?utm_source=transcriptReadyNotification&utm_medium=email#/s/51d702cbe5cc65a10a3711deb157bd8b374908f7ee1386a2dd9e02e9831a2a9a) held June 2 @ 10a - 12p EDT.
