@@ -1,0 +1,28 @@
+Agenda
+- Checking in on everyone: Blockers, Progress, Requests
+  - Steinbeis
+    - Scenario 2: preparing data which will put through GeoVolumes API, nearly complete, going to test data in Unreal Engine, web client
+    - Scenario 3: made map data of Stuttgart
+  - Simblocks
+    - Progressing, CDB Conversion in work, viewable examples are available utilizing the San Diego data set. Working on implementing Unreal libraries into Unity.
+  - InfoDao
+    - All data needs are met, NY and San Diego CDB are sufficient
+  - FlightSafety
+    - glTF extensions to handle all the items that are in OpenFlight, might need 6 or more extensions - it is a lot to digest. Multi-spectral imagery through leveraging Khronos materials.
+    - Looking into the best way to represent the physical materials to work with radar, will be difficult to fit everything in
+    - Difficult to find a viewer that can support so many extensions at the same time
+    - Leonard offering time to assist
+  - Ecere
+    - Publishing set for 3D Tiles, and visualization of CDB Packages, should have something by the end of next week.
+    - Steinbeis shared new glTF with high resolution for use in AR/VR
+  - Cesium
+    - Conversion of formats completed
+    - Working towards building a demo
+- Checking in Collaborations
+  - Humming along
+- Any GitHub Issue tracking needed
+  - How do we integrate 3D modeling in CityGML to InsideGML into CDB?
+    - Anticipated method was a hard switch, but an integrated switch in CDB-X would be very exciting. May be attending the [CDB SWG meeting](https://portal.ogc.org/?m=calendar&a=view&event_category=&event_id=72333) could be beneficial to discuss this
+    - Experiment working with glTF building, may occur outside of the timeframe for ISG
+- GitHub Wiki Resources
+- Member Services possible outreach
